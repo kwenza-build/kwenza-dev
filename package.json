@@ -12,6 +12,6 @@
   "dependencies": {
     "@antora/lunr-extension": "1.0.0-alpha.13",
     "antora": "3.2.1",
-    "highlight.js": "11.12.0"
+    "highlight.js": "11.13.0"
   }
 }
